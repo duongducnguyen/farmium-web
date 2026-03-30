@@ -9,4 +9,6 @@ return [
         'JWTFactory' => Tymon\JWTAuth\Facades\JWTFactory::class,
     ])->toArray(),
 
+    'supported_locales' => ['en', 'vi'],
+
 ];

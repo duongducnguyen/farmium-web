@@ -109,7 +109,8 @@ class PostResource extends Resource
                     ->sortable(),
                 TextColumn::make('title')
                     ->searchable(),
-                ImageColumn::make('image'),
+                ImageColumn::make('image')
+                    ->disk(config('filament.default_filesystem_disk')),
                 TextColumn::make('status'),
                 IconColumn::make('featured')
                     ->boolean(),

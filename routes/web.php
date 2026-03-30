@@ -12,6 +12,10 @@
 */
 
 use Wave\Facades\Wave;
+use App\Http\Controllers\LanguageController;
+
+// Language switcher
+Route::get('/language/{locale}', [LanguageController::class, 'switch'])->name('language.switch');
 
 // Wave routes
 Wave::routes();
